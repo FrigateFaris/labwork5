@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registan Travel - Booking</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header id="top">
+  <a href="index.html" class="logo">Registan <span>Travel</span></a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="booking.html" class="current">Booking</a>
+  </nav>
+  <a href="booking.html" class="btn btn-header">Book now</a>
+</header>
+
+<main>
+  <h2>Book a tour</h2>
+
+  <form id="bookingForm" class="booking-form" novalidate>
+    <label for="name" class="required">Name</label>
+    <input type="text" id="name">
+
+    <label for="email" class="required">Email</label>
+    <input type="email" id="email">
+
+    <label for="tour" class="required">Tour</label>
+    <select id="tour">
+      <option value="35">Old Tashkent Walk - 35 USD</option>
+      <option value="120">Registan &amp; Gur-e-Amir - 120 USD</option>
+      <option value="210">Khiva Itchan Kala - 210 USD</option>
+    </select>
+
+    <label for="travellers" class="required">Number of travellers</label>
+    <input type="number" id="travellers" min="1" max="12" value="1">
+
+    <label for="date">Date</label>
+    <input type="date" id="date">
+
+    <p id="total" class="total"></p>
+
+    <button type="submit" class="btn">Send request</button>
+  </form>
+
+  <div id="message"></div>
+</main>
+
+<footer>
+  <p>Registan Travel, Tashkent &copy; 2026</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
